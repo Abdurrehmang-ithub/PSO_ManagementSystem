@@ -1,0 +1,176 @@
+/* assets/css/style.css - Spreadsheet Style Theme */
+
+body {
+    background-color: #f8f9fa;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 14px;
+    color: #333;
+}
+
+/* Layout */
+#wrapper {
+    display: flex;
+    width: 100%;
+    height: 100vh;
+}
+
+#sidebar {
+    width: 250px;
+    background-color: #003366; /* Dark Blue */
+    color: white;
+    flex-shrink: 0;
+    overflow-y: auto;
+}
+
+#sidebar .brand {
+    padding: 20px;
+    background-color: #002244;
+    font-weight: bold;
+    font-size: 18px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+#sidebar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+#sidebar ul li a {
+    display: block;
+    padding: 15px 20px;
+    color: #cbd5e1;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+    transition: all 0.2s;
+}
+
+#sidebar ul li a:hover, #sidebar ul li a.active {
+    background-color: #004d28; /* Dark Green */
+    color: white;
+}
+
+#content {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    background-color: #fff;
+    overflow-x: hidden;
+}
+
+#header {
+    background-color: #004d28; /* Dark Green Header */
+    color: white;
+    padding: 15px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+#header .page-title {
+    margin: 0;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+#main-body {
+    padding: 20px;
+    overflow-y: auto;
+    flex-grow: 1;
+}
+
+/* Excel-like Tables */
+.excel-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+    background-color: white;
+}
+
+.excel-table th, .excel-table td {
+    border: 1px solid #d1d5db; /* Thin borders */
+    padding: 8px 12px;
+    text-align: left;
+}
+
+.excel-table th {
+    background-color: #003366; /* Dark Blue Sections for table headers */
+    color: white;
+    font-weight: 600;
+    position: sticky;
+    top: 0;
+}
+
+.excel-table tbody tr:nth-child(even) {
+    background-color: #f9fafb;
+}
+
+.excel-table tbody tr:hover {
+    background-color: #e5e7eb;
+}
+
+/* Forms */
+.form-group label {
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #003366;
+}
+
+.form-control, .form-select {
+    border-radius: 0; /* Square borders like excel */
+    border: 1px solid #d1d5db;
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: #004d28;
+    box-shadow: none;
+}
+
+/* Buttons */
+.btn-primary {
+    background-color: #004d28;
+    border-color: #004d28;
+    border-radius: 0;
+}
+
+.btn-primary:hover {
+    background-color: #00331b;
+    border-color: #00331b;
+}
+
+.btn-secondary {
+    background-color: #003366;
+    border-color: #003366;
+    border-radius: 0;
+}
+
+.btn-secondary:hover {
+    background-color: #002244;
+    border-color: #002244;
+}
+
+/* Dashboard Summary Boxes (Simple, not fancy cards) */
+.summary-box {
+    border: 1px solid #d1d5db;
+    padding: 15px;
+    background-color: #fff;
+    border-left: 5px solid #004d28;
+}
+.summary-box .title {
+    font-size: 12px;
+    text-transform: uppercase;
+    color: #6b7280;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+.summary-box .value {
+    font-size: 24px;
+    font-weight: bold;
+    color: #003366;
+}
+
+/* Status Colors */
+.text-green { color: #10b981; }
+.text-yellow { color: #f59e0b; }
+.text-red { color: #ef4444; }

@@ -1,0 +1,8 @@
+ALTER TABLE daily_readings
+CHANGE date reading_date DATE NOT NULL,
+CHANGE current_reading today_reading DECIMAL(12,2) NOT NULL,
+CHANGE net_sale net_sale_liters DECIMAL(12,2) NOT NULL,
+CHANGE rate fuel_rate DECIMAL(12,2) NOT NULL,
+CHANGE amount sale_amount DECIMAL(12,2) NOT NULL,
+ADD created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+ADD updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP;
